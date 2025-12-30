@@ -1,0 +1,44 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Dataset directory (too large for GitHub)
+JimCoded/
+
+# Model directories (too large for GitHub)
+ml/
+*.safetensors
+*.bin
+
+# Logs and temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Docker volumes
+data/
+
+# Compiled models (too large)
+*Compiled*/
+*compiled*/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Only ignore .env if it contains sensitive data
+# Current .env only has model config, so it's safe to include
